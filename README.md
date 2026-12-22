@@ -12,3 +12,7 @@ Each change goes through a branch and a pull request.
 2. Commit
 3. Pull request
 4. Merge
+
+## Credits
+
+Written together with @hyligan.
